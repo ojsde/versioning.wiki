@@ -2,7 +2,7 @@ Versioning for published articles has been developed at the ojs-de.net project i
 
 New versions can be created of published articles. Newly created versions get a copy of the metadata (without publication date) and galleys of the recent version.
 
-See GUI description: https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS
+See GUI description: https://github.com/ojsde/versioning/wiki/User-documentation
 
 ## URL structure
 
