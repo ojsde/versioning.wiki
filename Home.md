@@ -2,7 +2,7 @@ To allow the publication of a new version of a published article, the project [O
 
 ## Documentation
 * Description of the GUI: [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS)
-* Technical description: https://pkp.sfu.ca/wiki/index.php?title=Versioning
+* Technical description: https://github.com/ojsde/versioning/wiki/Technical-documentation
 
 ## Features 
 
