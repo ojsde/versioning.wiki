@@ -30,15 +30,14 @@ If DOIs are enabled for the journal, the default setting will be expanded per de
 The metadata of a submission is stored in the following tables:
 
 * <code>submissions</code> stores information about the submission (e.g. stage_id, date_submitted, etc.)
-* <code>published_submissions</code> stores the metadata of a published submission (<code>date_published</code> has been moved from here to <code>submission_settings</code>, to allow article versions with different publication dates)
-* <code>submission_settings</code> stores the metadata that can differ between article versions (and translations)
+* <code>submission_settings</code> stores the metadata that can differ between article versions (and translations) - new column: submission_version 
+* <code>published_submissions</code> stores the metadata of a published submission (version specific information is beeing added here)
 
-| submission_id | submission_version | locale | setting_name | setting_value | setting_type |
-| ------------- | ------------------ | ------ | ------------ | ------------- | ------------ |
-| 7 | 1 | | datePublished | 2017-05-01 | string |
-| 7 | 1| ...| ...| ...| ...|
-| 7| 2| | datePublished| 2017-05-08| string|
-| 7| 2| ...| ...| ...| ...|
+| published_submission_id | submission_id | issue_id | date_published | ... | published_submission_version | prev_ver_id | is_current_submission_version |
+| ------------- | ------------------ | ------ | ------------ | ------------- | ------------ | ---- | --- |
+| 1 | 1 | 1 | 2017-05-01 | ... | 1 | 0 | 0 | 
+| 2 | 1 | 1 | 2017-05-01 | ... | 2 | 0 | 0 | 
+
 
 ### Authors
 A collumn for the version number has been added to the <code>author_settings</code> table:
